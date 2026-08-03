@@ -30,8 +30,9 @@ const settings: SettingSchemaDesc[] = [
   {
     key: 'model',
     type: 'string',
+    kind: 'text',
     title: 'Model',
-    description: 'Choose the OpenAI model (e.g., "gpt-3.5-turbo").',
+    description: 'Enter any model version string (e.g., "gpt-3.5-turbo", "gemini-3.0").',
     default: 'gpt-3.5-turbo',
   },
   {
